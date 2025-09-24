@@ -1,0 +1,2 @@
+Name,Type,Scope,AnnotationType,ShortName,Description,Color,ChildrenSelectType,ParentName,Order
+Test Label,FINDING,IMAGE,BOUNDING_BOX,,,#ffeb3b,,,1.0
